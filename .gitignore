@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.streamlit/secrets.toml
+*.part
+*.zip
+du_lieu/pklot/
+du_lieu/pklot_1000/
+**/cache/
+ket_qua/*
+!ket_qua/kiem_tra_don_vi.txt
+!ket_qua/pklot_test_20261204_001631_248119/
+!ket_qua/mo_phong_test_20261203_052131_432888/

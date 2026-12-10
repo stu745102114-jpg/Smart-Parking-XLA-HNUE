@@ -1,0 +1,3 @@
+SMART PARKING V1.0
+2026-12-09
+Giữ nguyên mô hình và thuật toán PKLot 1.000 ảnh; bổ sung trang báo cáo và hướng dẫn GitHub.
