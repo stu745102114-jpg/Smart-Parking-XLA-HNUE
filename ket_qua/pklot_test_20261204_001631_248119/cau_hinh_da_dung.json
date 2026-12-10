@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "dataset_kind": "pklot",
+  "manifest_sha256": "475cbbf05147ffa50eac83414873e10121c51618ee94a9a020aa6cf250e0b12b",
+  "sklearn_version": "1.8.0",
+  "main": "hog_svm",
+  "models": {
+    "opencv": {
+      "name": "OpenCV gaussian sign=1",
+      "metrics": {
+        "n_slots": 5568,
+        "n_frames": 200,
+        "n_frames_complete": 175,
+        "accuracy": 0.9454022988505747,
+        "precision": 0.9532514234342223,
+        "recall": 0.9555422048663262,
+        "f1": 0.9543954395439542,
+        "macro_f1": 0.9431932454990464,
+        "recall_trong": 0.9303260384100045,
+        "coverage": 1.0,
+        "false_free_rate": 0.044457795133673775,
+        "tp": 3181,
+        "tn": 2083,
+        "fp": 156,
+        "fn": 148,
+        "unknown_busy": 0,
+        "unknown_free": 0,
+        "mae_free": 1.28,
+        "exact_count": 0.37714285714285717,
+        "exact_slots": 0.3142857142857143
+      },
+      "sha256": "2373251b5cae5ec3aad4961dc38b728fe297171212aed6c3516d90b646146186"
+    },
+    "hog_svm": {
+      "name": "HOG SVM gaussian C=0.01",
+      "metrics": {
+        "n_slots": 5568,
+        "n_frames": 200,
+        "n_frames_complete": 175,
+        "accuracy": 0.9723419540229885,
+        "precision": 0.9728924635090855,
+        "recall": 0.9810753980174226,
+        "f1": 0.9769667962907568,
+        "macro_f1": 0.9711800273588616,
+        "recall_trong": 0.9593568557391693,
+        "coverage": 1.0,
+        "false_free_rate": 0.018924601982577352,
+        "tp": 3266,
+        "tn": 2148,
+        "fp": 91,
+        "fn": 63,
+        "unknown_busy": 0,
+        "unknown_free": 0,
+        "mae_free": 0.8,
+        "exact_count": 0.6114285714285714,
+        "exact_slots": 0.6114285714285714
+      },
+      "sha256": "21a5b3947dd934a848a476a1783427ab14d5859f07264d129ea1d91a52821b6d"
+    }
+  },
+  "n_train": 600,
+  "n_validation": 200
+}

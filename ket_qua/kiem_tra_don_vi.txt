@@ -1,0 +1,17 @@
+test_all_rejected (test_he_thong.Tests.test_all_rejected) ... ok
+test_demo_model (test_he_thong.Tests.test_demo_model) ... ok
+test_hf_slots (test_he_thong.Tests.test_hf_slots) ... ok
+test_hog (test_he_thong.Tests.test_hog) ... ok
+test_manifest (test_he_thong.Tests.test_manifest) ... ok
+test_manual_import (test_he_thong.Tests.test_manual_import) ... ok
+test_metrics (test_he_thong.Tests.test_metrics) ... ok
+test_roi (test_he_thong.Tests.test_roi) ... ok
+test_split (test_he_thong.Tests.test_split) ... ok
+test_svm (test_he_thong.Tests.test_svm) ... ok
+test_unknown (test_he_thong.Tests.test_unknown) ... ok
+test_xml (test_he_thong.Tests.test_xml) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.242s
+
+OK

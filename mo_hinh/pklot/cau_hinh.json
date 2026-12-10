@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "dataset_kind": "pklot",
+  "manifest_sha256": "bb8dd7b4047bf48f60a14ecbb8fc724966dc35732ea4ce360bbf1bf504cd8631",
+  "sklearn_version": "1.8.0",
+  "main": "hog_svm",
+  "models": {
+    "opencv": {
+      "name": "OpenCV clahe sign=1",
+      "metrics": {
+        "n_slots": 1117,
+        "n_frames": 40,
+        "n_frames_complete": 37,
+        "accuracy": 0.9256938227394808,
+        "precision": 0.9312242090784044,
+        "recall": 0.9535211267605633,
+        "f1": 0.942240779401531,
+        "macro_f1": 0.9190501262126851,
+        "recall_trong": 0.8771498771498771,
+        "coverage": 1.0,
+        "false_free_rate": 0.04647887323943662,
+        "tp": 677,
+        "tn": 357,
+        "fp": 50,
+        "fn": 33,
+        "unknown_busy": 0,
+        "unknown_free": 0,
+        "mae_free": 1.6216216216216217,
+        "exact_count": 0.35135135135135137,
+        "exact_slots": 0.24324324324324326
+      },
+      "sha256": "3dde55eae8e0c878237035ab277a04265ae8427b38fe037ef6fb5dda953b4173"
+    },
+    "hog_svm": {
+      "name": "HOG SVM goc C=0.01",
+      "metrics": {
+        "n_slots": 1117,
+        "n_frames": 40,
+        "n_frames_complete": 37,
+        "accuracy": 0.9749328558639212,
+        "precision": 0.9871428571428571,
+        "recall": 0.9732394366197183,
+        "f1": 0.9801418439716313,
+        "macro_f1": 0.9730806307236797,
+        "recall_trong": 0.9778869778869779,
+        "coverage": 1.0,
+        "false_free_rate": 0.02676056338028169,
+        "tp": 691,
+        "tn": 398,
+        "fp": 9,
+        "fn": 19,
+        "unknown_busy": 0,
+        "unknown_free": 0,
+        "mae_free": 0.6756756756756757,
+        "exact_count": 0.4594594594594595,
+        "exact_slots": 0.4594594594594595
+      },
+      "sha256": "a65f82d90aa745e11153efa7789ba85ee55746aefb338309fb03906893ef0624"
+    }
+  },
+  "n_train": 100,
+  "n_validation": 40
+}
